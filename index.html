@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GD Store — Accueil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <div id="siteHeader"></div>
+
+  <section class="hero" id="accueil">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1400&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Nouvo Koleksyon / Nouvelle Collection</span>
+          <h1>Mode &amp; Style<br/><em>Pou tout moun</em></h1>
+          <p>Vêtements, chaussures, accessoires — tout sa ou bezwen nan yon sèl kote.</p>
+          <a href="boutique.html" class="btn btn-primary">Eksplore Kounye a</a>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1400&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Promo Espesyal / Offre Spéciale</span>
+          <h1>Tech &amp; Gadgets<br/><em>Dènye modèl</em></h1>
+          <p>Découvrez nos derniers gadgets et électroniques à prix imbattables.</p>
+          <a href="promo.html" class="btn btn-primary">Wè Promo yo</a>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1400&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Beauté & Soin</span>
+          <h1>Bèlte &amp; Swen<br/><em>Pou ou menm</em></h1>
+          <p>Produits beauté sélectionnés — pou w klere chak jou.</p>
+          <a href="boutique.html" class="btn btn-primary">Dekouvri</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-controls">
+      <button class="slide-dot active" data-slide="0"></button>
+      <button class="slide-dot" data-slide="1"></button>
+      <button class="slide-dot" data-slide="2"></button>
+    </div>
+    <button class="slide-arrow prev" id="slidePrev">&#8592;</button>
+    <button class="slide-arrow next" id="slideNext">&#8594;</button>
+  </section>
+
+  <div class="stats-bar">
+    <div class="stat-item">
+      <strong>500+</strong>
+      <span>Pwodwi disponib</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <strong>1K+</strong>
+      <span>Kliyan satisfè</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <strong>48h</strong>
+      <span>Livrezon rapide</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <strong>Delmas 33</strong>
+      <span>Adrès nou</span>
+    </div>
+  </div>
+
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Kategorí / Catégories</span>
+        <h2>Sa nou vann</h2>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card" data-filter="mode">
+          <div class="cat-img" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80')"></div>
+          <div class="cat-overlay">
+            <h3>Mode & Vêtements</h3>
+            <span>Rad pou fi, gason & timoun</span>
+          </div>
+        </div>
+        <div class="cat-card" data-filter="chaussures">
+          <div class="cat-img" style="background-image: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80')"></div>
+          <div class="cat-overlay">
+            <h3>Chaussures</h3>
+            <span>Tout stil, tout tay</span>
+          </div>
+        </div>
+        <div class="cat-card" data-filter="tech">
+          <div class="cat-img" style="background-image: url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80')"></div>
+          <div class="cat-overlay">
+            <h3>Tech & Gadgets</h3>
+            <span>Elektwonik dènye modèl</span>
+          </div>
+        </div>
+        <div class="cat-card" data-filter="accessoires">
+          <div class="cat-img" style="background-image: url('https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=80')"></div>
+          <div class="cat-overlay">
+            <h3>Accessoires & Bijoux</h3>
+            <span>Boucles, sacs, montre...</span>
+          </div>
+        </div>
+        <div class="cat-card" data-filter="beaute">
+          <div class="cat-img" style="background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80')"></div>
+          <div class="cat-overlay">
+            <h3>Beauté & Soin</h3>
+            <span>Makiyaj, parfum, swen po</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story-section">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-content">
+          <span class="section-tag">Notre Histoire</span>
+          <h2>GD Store — Depi 2020</h2>
+          <p>Fondé en 2020 à Delmas 33, GD Store est né d'une passion pour la mode et les produits de qualité. Notre mission : offrir aux Haïtiens des produits authentiques, des vêtements tendance, des gadgets tech et des soins beauté accessibles.</p>
+          <p>Avec plus de 500 produits disponibles et 1000+ clients satisfaits, nous nous engageons à livrer rapidement dans Port-au-Prince et ses environs. Chaque commande est préparée avec soin pour garantir votre satisfaction.</p>
+          <a href="boutique.html" class="btn btn-primary">Découvrez nos produits</a>
+        </div>
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80" alt="Notre boutique à Delmas 33" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section beauty-home">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Beauté & Soin</span>
+        <h2>Produits beauté choisis pou ou</h2>
+      </div>
+      <div class="beauty-grid">
+        <div class="beauty-card">
+          <div class="beauty-icon">💧</div>
+          <h3>Swen po</h3>
+          <p>Netwayaj, idratasyon, ak serom ki fè po ou briye chak jou.</p>
+        </div>
+        <div class="beauty-card">
+          <div class="beauty-icon">💄</div>
+          <h3>Maquillage</h3>
+          <p>Palèt koulè, baton ak pwodwi long dire pou yon make-up pwofesyonèl.</p>
+        </div>
+        <div class="beauty-card">
+          <div class="beauty-icon">🌿</div>
+          <h3>Swen cheve</h3>
+          <p>Oli, mask, e tretman pou cheve briyan ak byen nouri.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Poukisa GD Store?</span>
+        <h2>Nou diferan</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>Livrezon Rapid</h3>
+          <p>Livraison Port-au-Prince & alentours en 24–48h. Nou livré lakay ou!</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✅</div>
+          <h3>Kalite Garanti</h3>
+          <p>Tout pwodwi nou yo pase nan yon verifikasyon. Qualité vérifiée avant livraison.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💰</div>
+          <h3>Pri Konpetitif</h3>
+          <p>Meilleur rapport qualité/prix. Nou jwenn sa ki pi bon pou pòkèt ou.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📲</div>
+          <h3>Support WhatsApp</h3>
+          <p>Ekri nou sou WhatsApp. Nou la pou répondre à toutes vos questions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔄</div>
+          <h3>Retounen Fasil</h3>
+          <p>Si pwodwi a pa bon, nou jere retou san pwoblèm.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎁</div>
+          <h3>Pakèt Kado</h3>
+          <p>Packaging cadeau disponible pour vos proches. Surprann moun ou renmen yo!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Prêt à découvrir nos produits ?</h2>
+        <p>Parcourez notre boutique en ligne et trouvez ce qu'il vous faut. Livraison rapide garantie !</p>
+        <div class="cta-buttons">
+          <a href="boutique.html" class="btn btn-primary">Voir la boutique</a>
+          <a href="promo.html" class="btn btn-outline">Voir les promos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="siteFooter"></div>
+  <div id="sitePanels"></div>
+  <script src="components.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
