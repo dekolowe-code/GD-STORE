@@ -333,6 +333,7 @@ let visibleCount = 8;
 let currentSlide = 0;
 let slideInterval;
 let testiOffset = 0;
+let modalCarouselInterval; // Pour l'autoplay du modal
 
 // ===========================
 // UTILS
@@ -574,6 +575,32 @@ function goToModalCarouselImage(carouselId, index) {
   dots[index].classList.add('active');
 }
 
+function startModalCarouselAutoplay(carouselId, totalImages) {
+  // Arrêter l'autoplay précédent s'il existe
+  stopModalCarouselAutoplay();
+
+  let currentIndex = 0;
+
+  modalCarouselInterval = setInterval(() => {
+    currentIndex = (currentIndex + 1) % totalImages;
+    changeModalCarouselImage(carouselId, 1);
+  }, 3000); // Change d'image toutes les 3 secondes
+}
+
+function stopModalCarouselAutoplay() {
+  if (modalCarouselInterval) {
+    clearInterval(modalCarouselInterval);
+    modalCarouselInterval = null;
+  }
+}
+
+function restartModalAutoplay(carouselId) {
+  stopModalCarouselAutoplay();
+  setTimeout(() => {
+    startModalCarouselAutoplay(carouselId);
+  }, 5000); // Redémarrer après 5 secondes d'inactivité
+}
+
 // Make functions globally available
 window.changeCarouselImage = changeCarouselImage;
 window.goToCarouselImage = goToCarouselImage;
@@ -607,6 +634,9 @@ function initImageCarousels() {
       const carouselId = target.dataset.modalCarousel;
       const direction = parseInt(target.dataset.direction);
       changeModalCarouselImage(carouselId, direction);
+
+      // Redémarrer l'autoplay après interaction manuelle
+      restartModalAutoplay(carouselId);
     }
 
     // Handle modal carousel dots
@@ -615,6 +645,9 @@ function initImageCarousels() {
       const carouselId = target.dataset.modalCarousel;
       const slideIndex = parseInt(target.dataset.slide);
       goToModalCarouselImage(carouselId, slideIndex);
+
+      // Redémarrer l'autoplay après interaction manuelle
+      restartModalAutoplay(carouselId);
     }
   });
 }
@@ -822,11 +855,19 @@ function openProductModal(id) {
 
   document.getElementById('productModal').classList.add('open');
   document.body.style.overflow = 'hidden';
+
+  // Démarrer l'autoplay si plusieurs images
+  if (images.length > 1) {
+    startModalCarouselAutoplay(modalId, images.length);
+  }
 }
 
 function closeModal() {
   document.getElementById('productModal').classList.remove('open');
   document.body.style.overflow = '';
+
+  // Arrêter l'autoplay du modal
+  stopModalCarouselAutoplay();
 }
 
 // ===========================
